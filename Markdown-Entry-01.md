@@ -1,4 +1,4 @@
-# learning-journal
+# Markdown - The Basics
 
 GitHub Pages is a service that provides a simple solution for one to create their own customized webpage.  Formatted text, user uploaded images, and applying basic themes to your webpage is possible by using a syntax style called Markdown.  In minutes you can upload your content and have a URL path to display your document.  
 
