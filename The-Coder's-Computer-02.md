@@ -1,4 +1,4 @@
-## The Coder's Computer Review
+# The Coder's Computer Review
 
 The author of this piece suggests that the importance of the "right" text editor is simply the one that helps you do your job the most.  Picking the right text editor should be personal to each developer because we must all seek the right tool for the job.
 
